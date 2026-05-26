@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Лапкин парк</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ═══ ШАПКА ═══ -->
+<header class="header">
+  <div class="header__inner">
+    <a href="index.html" class="logo">
+      <div class="logo__icon">🌲</div>
+      <div class="logo__text">
+        <span class="logo__name">Лапкин парк</span>
+        <span class="logo__sub">Кострома</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="afisha.html">Афиша</a>
+      <a href="#">Активности</a>
+      <a href="#">Хаски-парк</a>
+      <a href="#">Мастер-классы</a>
+      <a href="#">Фестивали</a>
+      <a href="#">Школам и корпоративам</a>
+      <a href="#">Блог</a>
+      <a href="contacts.html" class="active">Контакты</a>
+      <a href="afisha.html" class="header__cta">Купить билет</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ═══ ГЕРОЙ СТРАНИЦЫ ═══ -->
+<section class="page-hero">
+  <div class="container">
+    <h1 class="page-hero__title">Как нас найти</h1>
+    <p class="page-hero__subtitle">Мы в Костроме — приезжайте, будем рады видеть вас</p>
+  </div>
+</section>
+
+<!-- ═══ КАРТА + КОНТАКТЫ ═══ -->
+<section class="section">
+  <div class="container">
+    <div class="contacts-grid">
+
+      <!-- Карта -->
+      <div>
+        <div class="map-placeholder">
+          <span>🗺️</span>
+          <div class="map-placeholder__text">
+            Здесь будет интерактивная карта Яндекс / Google Maps<br>
+            <span style="font-size:0.8rem;opacity:0.6;">г. Кострома, [адрес парка]</span>
+          </div>
+        </div>
+
+        <!-- Как добраться -->
+        <div style="margin-top:32px;">
+          <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--brown-dark);margin-bottom:20px;">
+            Как добраться
+          </h3>
+
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <div style="display:flex;gap:16px;align-items:flex-start;padding:16px;background:var(--white);border-radius:var(--radius-md);border:1px solid var(--cream-deeper);">
+              <div style="font-size:1.5rem;width:40px;flex-shrink:0;text-align:center;">🚗</div>
+              <div>
+                <div style="font-weight:600;color:var(--brown-dark);margin-bottom:4px;">На автомобиле</div>
+                <div style="font-size:0.88rem;color:var(--text-mid);line-height:1.7;">
+                  Из центра Костромы по [название трассы] в сторону [ориентир].
+                  Бесплатная парковка на 80 мест у входа в парк.
+                </div>
+              </div>
+            </div>
+            <div style="display:flex;gap:16px;align-items:flex-start;padding:16px;background:var(--white);border-radius:var(--radius-md);border:1px solid var(--cream-deeper);">
+              <div style="font-size:1.5rem;width:40px;flex-shrink:0;text-align:center;">🚌</div>
+              <div>
+                <div style="font-weight:600;color:var(--brown-dark);margin-bottom:4px;">На автобусе</div>
+                <div style="font-size:0.88rem;color:var(--text-mid);line-height:1.7;">
+                  Маршруты №[XX] и №[XX] от остановки «[Название]».
+                  Выход на остановке «[Название]», далее 5 минут пешком.
+                </div>
+              </div>
+            </div>
+            <div style="display:flex;gap:16px;align-items:flex-start;padding:16px;background:var(--white);border-radius:var(--radius-md);border:1px solid var(--cream-deeper);">
+              <div style="font-size:1.5rem;width:40px;flex-shrink:0;text-align:center;">🚕</div>
+              <div>
+                <div style="font-weight:600;color:var(--brown-dark);margin-bottom:4px;">На такси</div>
+                <div style="font-size:0.88rem;color:var(--text-mid);line-height:1.7;">
+                  Яндекс Такси, Uber — примерно 10–15 минут от центра города.
+                  Скажите водителю: «Лапкин парк» или введите точный адрес.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Контактные данные + форма -->
+      <div>
+
+        <!-- Контактная информация -->
+        <div class="contact-info" style="margin-bottom:40px;">
+          <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--brown-dark);margin-bottom:4px;">
+            Контактная информация
+          </h3>
+
+          <div class="contact-item">
+            <div class="contact-item__icon">📍</div>
+            <div>
+              <div class="contact-item__label">Адрес</div>
+              <div class="contact-item__value">г. Кострома, [улица, дом]<br>
+                <span style="font-size:0.85rem;font-weight:400;color:var(--text-light);">Ориентир: [заметный объект рядом]</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item__icon">📞</div>
+            <div>
+              <div class="contact-item__label">Телефон</div>
+              <div class="contact-item__value">
+                <a href="tel:+74942XXXXXX">+7 (4942) XX-XX-XX</a><br>
+                <span style="font-size:0.82rem;font-weight:400;color:var(--text-light);">Пн–Вс с 09:00 до 21:00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item__icon">✉️</div>
+            <div>
+              <div class="contact-item__label">Электронная почта</div>
+              <div class="contact-item__value">
+                <a href="mailto:info@lapkinpark.ru">info@lapkinpark.ru</a><br>
+                <span style="font-size:0.82rem;font-weight:400;color:var(--text-light);">Отвечаем в течение 2 часов</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item__icon">🕐</div>
+            <div>
+              <div class="contact-item__label">Режим работы</div>
+              <div class="contact-item__value">
+                <span style="display:flex;gap:24px;flex-wrap:wrap;">
+                  <span>Пн–Пт: <strong>10:00–20:00</strong></span>
+                  <span>Сб–Вс: <strong>09:00–22:00</strong></span>
+                </span>
+                <span style="font-size:0.82rem;font-weight:400;color:var(--terra);">В праздничные дни режим может отличаться</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Соцсети -->
+          <div style="padding:20px;background:var(--white);border-radius:var(--radius-md);border:1px solid var(--cream-deeper);">
+            <div style="font-size:0.8rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--text-light);margin-bottom:16px;">
+              Мы в социальных сетях
+            </div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="#" style="
+                display:flex;align-items:center;gap:8px;
+                padding:10px 18px;
+                background:var(--cream-dark);
+                border-radius:var(--radius-sm);
+                font-size:0.88rem;font-weight:600;
+                color:var(--brown-dark);
+                transition:var(--transition);
+                border:1px solid var(--cream-deeper);
+              " onmouseover="this.style.background='var(--ochre)';this.style.color='var(--brown-dark)'"
+                 onmouseout="this.style.background='var(--cream-dark)';this.style.color='var(--brown-dark)'">
+                ВКонтакте
+              </a>
+              <a href="#" style="
+                display:flex;align-items:center;gap:8px;
+                padding:10px 18px;
+                background:var(--cream-dark);
+                border-radius:var(--radius-sm);
+                font-size:0.88rem;font-weight:600;
+                color:var(--brown-dark);
+                transition:var(--transition);
+                border:1px solid var(--cream-deeper);
+              " onmouseover="this.style.background='var(--ochre)'"
+                 onmouseout="this.style.background='var(--cream-dark)'">
+                Telegram
+              </a>
+              <a href="#" style="
+                display:flex;align-items:center;gap:8px;
+                padding:10px 18px;
+                background:var(--cream-dark);
+                border-radius:var(--radius-sm);
+                font-size:0.88rem;font-weight:600;
+                color:var(--brown-dark);
+                transition:var(--transition);
+                border:1px solid var(--cream-deeper);
+              " onmouseover="this.style.background='var(--ochre)'"
+                 onmouseout="this.style.background='var(--cream-dark)'">
+                Одноклассники
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Форма обратной связи -->
+        <div class="contact-form">
+          <h3 class="contact-form__title">Написать нам</h3>
+          <p style="font-size:0.9rem;color:var(--text-mid);margin-bottom:24px;line-height:1.7;">
+            Вопросы о мероприятиях, корпоративных заявках, школьных группах
+            или просто хотите узнать больше о парке — напишите, ответим быстро.
+          </p>
+
+          <form style="display:flex;flex-direction:column;gap:16px;">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div class="form-group">
+                <label class="form-label">Имя *</label>
+                <input type="text" class="form-input" placeholder="Ваше имя">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Телефон *</label>
+                <input type="tel" class="form-input" placeholder="+7 (___) ___-__-__">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-input" placeholder="example@mail.ru">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Тема обращения</label>
+              <select class="form-select">
+                <option value="">Выберите тему</option>
+                <option>Вопрос о мероприятии / билетах</option>
+                <option>Корпоративное мероприятие</option>
+                <option>Школьная экскурсия</option>
+                <option>Мастер-классы</option>
+                <option>Хаски-парк</option>
+                <option>Аренда площадки</option>
+                <option>Другой вопрос</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Сообщение</label>
+              <textarea class="form-textarea" placeholder="Расскажите подробнее — мы готовы помочь..."></textarea>
+            </div>
+
+            <div style="display:flex;align-items:flex-start;gap:10px;">
+              <input type="checkbox" id="agree" style="margin-top:3px;accent-color:var(--terra);">
+              <label for="agree" style="font-size:0.82rem;color:var(--text-light);line-height:1.6;cursor:pointer;">
+                Я согласен(а) на обработку персональных данных в соответствии
+                с <a href="#" style="color:var(--terra);text-decoration:underline;">политикой конфиденциальности</a>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg" style="width:100%;justify-content:center;">
+              Отправить сообщение →
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FAQ ═══ -->
+<section class="section section--alt">
+  <div class="container container--narrow">
+    <div class="section__head">
+      <span class="section__eyebrow">Частые вопросы</span>
+      <h2 class="section__title">Часто спрашивают</h2>
+      <div class="ornament"><span class="ornament-symbol">◆ ◇ ◆</span></div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px;">
+
+      <!-- FAQ items -->
+      <details style="
+        background:var(--white);border-radius:var(--radius-md);
+        border:1px solid var(--cream-deeper);
+        overflow:hidden;
+      ">
+        <summary style="
+          padding:20px 24px;cursor:pointer;
+          font-family:'Playfair Display',serif;font-size:1rem;
+          color:var(--brown-dark);font-weight:600;
+          list-style:none;display:flex;justify-content:space-between;align-items:center;
+        ">
+          Нужно ли покупать билет заранее?
+          <span style="color:var(--ochre);font-size:1.2rem;">◆</span>
+        </summary>
+        <div style="padding:0 24px 20px;color:var(--text-mid);font-size:0.92rem;line-height:1.8;border-top:1px solid var(--cream-deeper);">
+          <br>Для крупных фестивалей и популярных мастер-классов — да, рекомендуем. Билеты на Ивана Купалу и осенние ярмарки разбирают за 1–2 недели. Для хаски-прогулок и ряда активностей можно прийти без записи в рабочие дни.
+        </div>
+      </details>
+
+      <details style="
+        background:var(--white);border-radius:var(--radius-md);
+        border:1px solid var(--cream-deeper);
+        overflow:hidden;
+      ">
+        <summary style="
+          padding:20px 24px;cursor:pointer;
+          font-family:'Playfair Display',serif;font-size:1rem;
+          color:var(--brown-dark);font-weight:600;
+          list-style:none;display:flex;justify-content:space-between;align-items:center;
+        ">
+          Есть ли скидки для детей и пенсионеров?
+          <span style="color:var(--ochre);font-size:1.2rem;">◆</span>
+        </summary>
+        <div style="padding:0 24px 20px;color:var(--text-mid);font-size:0.92rem;line-height:1.8;border-top:1px solid var(--cream-deeper);">
+          <br>Дети до 3 лет — бесплатно. Дети 3–12 лет — скидка 30–40% (зависит от мероприятия). Пенсионеры и льготные категории — скидка 15% по предъявлению документа.
+        </div>
+      </details>
+
+      <details style="
+        background:var(--white);border-radius:var(--radius-md);
+        border:1px solid var(--cream-deeper);
+        overflow:hidden;
+      ">
+        <summary style="
+          padding:20px 24px;cursor:pointer;
+          font-family:'Playfair Display',serif;font-size:1rem;
+          color:var(--brown-dark);font-weight:600;
+          list-style:none;display:flex;justify-content:space-between;align-items:center;
+        ">
+          Работает ли парк в дождь?
+          <span style="color:var(--ochre);font-size:1.2rem;">◆</span>
+        </summary>
+        <div style="padding:0 24px 20px;color:var(--text-mid);font-size:0.92rem;line-height:1.8;border-top:1px solid var(--cream-deeper);">
+          <br>Да, большинство мероприятий проходят в любую погоду — у нас есть крытые зоны и навесы. Отдельные активности (стрельба из лука, верёвочный городок) при сильном дожде переносятся. Следите за обновлениями в афише.
+        </div>
+      </details>
+
+      <details style="
+        background:var(--white);border-radius:var(--radius-md);
+        border:1px solid var(--cream-deeper);
+        overflow:hidden;
+      ">
+        <summary style="
+          padding:20px 24px;cursor:pointer;
+          font-family:'Playfair Display',serif;font-size:1rem;
+          color:var(--brown-dark);font-weight:600;
+          list-style:none;display:flex;justify-content:space-between;align-items:center;
+        ">
+          Можно ли организовать день рождения в парке?
+          <span style="color:var(--ochre);font-size:1.2rem;">◆</span>
+        </summary>
+        <div style="padding:0 24px 20px;color:var(--text-mid);font-size:0.92rem;line-height:1.8;border-top:1px solid var(--cream-deeper);">
+          <br>Конечно! Мы организуем дни рождения для детей и взрослых: сказочная программа, мастер-классы, угощение, фотозоны. Минимальная группа — 10 человек. Пишите нам через форму выше или звоните — обсудим детали.
+        </div>
+      </details>
+
+      <details style="
+        background:var(--white);border-radius:var(--radius-md);
+        border:1px solid var(--cream-deeper);
+        overflow:hidden;
+      ">
+        <summary style="
+          padding:20px 24px;cursor:pointer;
+          font-family:'Playfair Display',serif;font-size:1rem;
+          color:var(--brown-dark);font-weight:600;
+          list-style:none;display:flex;justify-content:space-between;align-items:center;
+        ">
+          Есть ли кафе или точки питания в парке?
+          <span style="color:var(--ochre);font-size:1.2rem;">◆</span>
+        </summary>
+        <div style="padding:0 24px 20px;color:var(--text-mid);font-size:0.92rem;line-height:1.8;border-top:1px solid var(--cream-deeper);">
+          <br>Да, в парке работают лесное кафе «Берёзка» (пироги, блины, чай, горячие блюда) и летняя закусочная. На крупных фестивалях открывается ярмарка уличной еды с 10–15 точками.
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section class="cta-banner">
+  <div class="container">
+    <h2 class="cta-banner__title">Ждём вас в Лапкин парке!</h2>
+    <p class="cta-banner__text">
+      Приезжайте с семьёй, с классом или с командой —
+      у нас найдётся что-то особенное для каждого.
+    </p>
+    <div class="cta-banner__actions">
+      <a href="afisha.html" class="btn btn--primary btn--lg">Посмотреть афишу</a>
+      <a href="index.html" class="btn btn--outline btn--lg">На главную</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ПОДВАЛ ═══ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="logo" style="margin-bottom:16px;">
+          <div class="logo__icon">🌲</div>
+          <div class="logo__text">
+            <span class="logo__name">Лапкин парк</span>
+            <span class="logo__sub">Кострома</span>
+          </div>
+        </div>
+        <p class="footer__desc">
+          Парк активного отдыха в Костроме. Семейный, тёплый,
+          сказочный — место, куда хочется возвращаться снова и снова.
+        </p>
+      </div>
+      <div>
+        <div class="footer__title">Разделы</div>
+        <div class="footer__links">
+          <a href="index.html">Главная</a>
+          <a href="afisha.html">Афиша событий</a>
+          <a href="#">Хаски-парк</a>
+          <a href="#">Мастер-классы</a>
+          <a href="#">Фестивали</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer__title">Для групп</div>
+        <div class="footer__links">
+          <a href="#">Школьникам</a>
+          <a href="#">Корпоративам</a>
+          <a href="#">Дни рождения</a>
+          <a href="#">Трансфер</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer__title">Контакты</div>
+        <div class="footer__contact">
+          <strong>Адрес:</strong><br>
+          г. Кострома, [адрес парка]<br><br>
+          <strong>Телефон:</strong><br>
+          <a href="tel:+74942XXXXXX" style="color:var(--gold)">+7 (4942) XX-XX-XX</a><br><br>
+          <strong>Режим работы:</strong><br>
+          Пн–Пт: 10:00–20:00<br>
+          Сб–Вс: 09:00–22:00
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Лапкин парк. Все права защищены.</span>
+      <span>Политика конфиденциальности · Публичная оферта</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

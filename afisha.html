@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Афиша событий — Лапкин парк</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ═══ ШАПКА ═══ -->
+<header class="header">
+  <div class="header__inner">
+    <a href="index.html" class="logo">
+      <div class="logo__icon">🌲</div>
+      <div class="logo__text">
+        <span class="logo__name">Лапкин парк</span>
+        <span class="logo__sub">Кострома</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="afisha.html" class="active">Афиша</a>
+      <a href="#">Активности</a>
+      <a href="#">Хаски-парк</a>
+      <a href="#">Мастер-классы</a>
+      <a href="#">Фестивали</a>
+      <a href="#">Школам и корпоративам</a>
+      <a href="#">Блог</a>
+      <a href="contacts.html">Контакты</a>
+      <a href="#" class="header__cta">Купить билет</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ═══ ГЕРОЙ СТРАНИЦЫ ═══ -->
+<section class="page-hero">
+  <div class="container">
+    <h1 class="page-hero__title">Афиша событий</h1>
+    <p class="page-hero__subtitle">Фестивали, мастер-классы, хаски и народные гулянья — всё лето впереди</p>
+  </div>
+</section>
+
+<!-- ═══ ФИЛЬТРЫ ═══ -->
+<div class="afisha-filters">
+  <div class="container">
+    <div class="filters__row">
+      <span style="font-size:0.82rem;font-weight:600;color:var(--text-mid);margin-right:4px;">Категория:</span>
+      <button class="filter-btn active">Все события</button>
+      <button class="filter-btn">Фестивали</button>
+      <button class="filter-btn">Мастер-классы</button>
+      <button class="filter-btn">Хаски-парк</button>
+      <button class="filter-btn">Детям</button>
+      <button class="filter-btn">Корпоративам</button>
+
+      <div style="margin-left:auto;display:flex;gap:12px;align-items:center;">
+        <select class="filter-select">
+          <option>Любой месяц</option>
+          <option>Июнь 2026</option>
+          <option>Июль 2026</option>
+          <option>Август 2026</option>
+          <option>Сентябрь 2026</option>
+        </select>
+        <select class="filter-select">
+          <option>Любой возраст</option>
+          <option>Для детей</option>
+          <option>Для взрослых</option>
+          <option>Семейные</option>
+        </select>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ ИЗБРАННОЕ СОБЫТИЕ ═══ -->
+<section style="padding:40px 0 0;">
+  <div class="container">
+    <!-- Большая карточка главного события -->
+    <div style="
+      background: var(--white);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: 0 8px 40px var(--shadow-strong);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      margin-bottom: 48px;
+      border: 2px solid var(--cream-deeper);
+    ">
+      <div style="position:relative;min-height:380px;overflow:hidden;">
+        <img src="https://picsum.photos/seed/kupala2024/800/600" alt="Иван Купала" style="width:100%;height:100%;object-fit:cover;">
+        <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(61,31,8,0.5),transparent);"></div>
+        <span style="
+          position:absolute;top:24px;left:24px;
+          background:var(--terra);color:var(--white);
+          font-size:0.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;
+          padding:6px 18px;border-radius:100px;
+        ">⭐ Главное событие</span>
+      </div>
+      <div style="padding:48px;display:flex;flex-direction:column;justify-content:center;">
+        <span style="font-size:0.78rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--terra);margin-bottom:16px;">
+          🎆 Фестиваль · 7 июня 2026
+        </span>
+        <h2 style="font-family:'Playfair Display',serif;font-size:2.2rem;color:var(--brown-dark);margin-bottom:16px;line-height:1.2;">
+          Иван Купала — ночь огня и воды
+        </h2>
+        <p style="color:var(--text-mid);line-height:1.8;margin-bottom:24px;font-size:0.95rem;">
+          Один из главных летних праздников Лапкин парка. Хороводы,
+          прыжки через костёр, плетение венков, запуск фонариков,
+          народная музыка и угощение — незабываемый вечер для всей семьи.
+        </p>
+        <div style="display:flex;gap:24px;margin-bottom:32px;flex-wrap:wrap;">
+          <div>
+            <div style="font-size:0.75rem;color:var(--text-light);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Начало</div>
+            <div style="font-weight:600;color:var(--brown-dark);">16:00</div>
+          </div>
+          <div>
+            <div style="font-size:0.75rem;color:var(--text-light);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Место</div>
+            <div style="font-weight:600;color:var(--brown-dark);">Главная поляна</div>
+          </div>
+          <div>
+            <div style="font-size:0.75rem;color:var(--text-light);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Возраст</div>
+            <div style="font-weight:600;color:var(--brown-dark);">Все возрасты</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:24px;flex-wrap:wrap;">
+          <div>
+            <div style="font-size:0.78rem;color:var(--text-light);margin-bottom:2px;">Стоимость</div>
+            <div style="font-family:'Playfair Display',serif;font-size:2rem;font-weight:900;color:var(--terra);">от 800 ₽</div>
+          </div>
+          <a href="event.html" class="btn btn--primary btn--lg">Купить билет</a>
+          <a href="event.html" class="btn btn--outline" style="color:var(--terra);border-color:var(--terra);">Подробнее</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ СОБЫТИЯ ИЮНЯ ═══ -->
+<section style="padding:0 0 80px;">
+  <div class="container">
+
+    <div style="margin-bottom:32px;">
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--brown-dark);display:flex;align-items:center;gap:16px;">
+        <span>Июнь 2026</span>
+        <span style="flex:1;height:1px;background:var(--cream-deeper);"></span>
+        <span style="font-size:0.85rem;font-family:'Lora',serif;font-weight:400;color:var(--text-light);">12 событий</span>
+      </h3>
+    </div>
+
+    <div class="events-grid">
+
+      <div class="event-card">
+        <div class="event-card__img">
+          <img src="https://loremflickr.com/600/400/husky,dog,snow" alt="Хаски-парк">
+          <span class="event-card__category cat--husky">Хаски-парк</span>
+          <span class="event-card__date-badge">8 июня</span>
+        </div>
+        <div class="event-card__body">
+          <div class="event-card__meta">
+            <span>🕐 11:00–18:00</span>
+            <span>👥 От 3 лет</span>
+          </div>
+          <h3 class="event-card__title">Утро с хаски: знакомство и прогулка</h3>
+          <p class="event-card__text">Утренняя прогулка по лесной тропе с двумя хаски-проводниками. Фотосессия и угощение собак включены.</p>
+          <div class="event-card__footer">
+            <div class="event-card__price">600 ₽<small>с человека</small></div>
+            <a href="event.html" class="btn btn--primary btn--sm">Записаться</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-card__img">
+          <img src="https://loremflickr.com/600/400/basket,weaving,craft" alt="Лозоплетение">
+          <span class="event-card__category cat--masterclass">Мастер-класс</span>
+          <span class="event-card__date-badge">14 июня</span>
+        </div>
+        <div class="event-card__body">
+          <div class="event-card__meta">
+            <span>🕐 13:00 / 15:30</span>
+            <span>👥 От 10 лет</span>
+          </div>
+          <h3 class="event-card__title">Лозоплетение: корзина своими руками</h3>
+          <p class="event-card__text">Научитесь плести настоящие корзины из ивовых прутьев с деревенским мастером. Готовое изделие забираете домой.</p>
+          <div class="event-card__footer">
+            <div class="event-card__price">1 500 ₽<small>за место</small></div>
+            <a href="event.html" class="btn btn--primary btn--sm">Записаться</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-card__img">
+          <img src="https://loremflickr.com/600/400/archery,bow,arrow" alt="Стрельба из лука">
+          <span class="event-card__category cat--kids">Активности</span>
+          <span class="event-card__date-badge">15 июня</span>
+        </div>
+        <div class="event-card__body">
+          <div class="event-card__meta">
+            <span>🕐 10:00–17:00</span>
+            <span>👥 От 8 лет</span>
+          </div>
+          <h3 class="event-card__title">Стрельба из лука: курс богатыря</h3>
+          <p class="event-card__text">Занятие по стрельбе из традиционного лука с инструктором. Получите грамоту «Метký стрелок Лапкин парка».</p>
+          <div class="event-card__footer">
+            <div class="event-card__price">700 ₽<small>за занятие</small></div>
+            <a href="event.html" class="btn btn--primary btn--sm">Записаться</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-card__img">
+          <img src="https://loremflickr.com/600/400/pottery,clay,ceramic" alt="Гончарство">
+          <span class="event-card__category cat--masterclass">Мастер-класс</span>
+          <span class="event-card__date-badge">21 июня</span>
+        </div>
+        <div class="event-card__body">
+          <div class="event-card__meta">
+            <span>🕐 13:00 / 15:00</span>
+            <span>👥 От 7 лет</span>
+          </div>
+          <h3 class="event-card__title">Гончарный мастер-класс «Живая глина»</h3>
+          <p class="event-card__text">Слепите кружку или миску под руководством мастера. Все материалы включены, изделие получите через неделю после обжига.</p>
+          <div class="event-card__footer">
+            <div class="event-card__price">1 200 ₽<small>за место</small></div>
+            <a href="event.html" class="btn btn--primary btn--sm">Записаться</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-card__img">
+          <img src="https://loremflickr.com/600/400/teambuilding,outdoor,forest" alt="Корпоратив">
+          <span class="event-card__category cat--corporate">Корпоратив</span>
+          <span class="event-card__date-badge">22 июня</span>
+        </div>
+        <div class="event-card__body">
+          <div class="event-card__meta">
+            <span>🕐 под заказ</span>
+            <span>👥 Группа 20–100</span>
+          </div>
+          <h3 class="event-card__title">Летний тимбилдинг в лесу</h3>
+          <p class="event-card__text">Командный квест по лесным тропам, народные игры, верёвочный городок и шашлычная зона. Под ключ для вашей команды.</p>
+          <div class="event-card__footer">
+            <div class="event-card__price">от 3 500 ₽<small>за человека</small></div>
+            <a href="contacts.html" class="btn btn--green btn--sm">Запрос</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-card__img">
+          <img src="https://loremflickr.com/600/400/children,forest,adventure" alt="Сказочная программа">
+          <span class="event-card__category cat--kids">Детям</span>
+          <span class="event-card__date-badge">28 июня</span>
+        </div>
+        <div class="event-card__body">
+          <div class="event-card__meta">
+            <span>🕐 12:00 / 15:00</span>
+            <span>👥 3–12 лет</span>
+          </div>
+          <h3 class="event-card__title">Сказочный квест «По следам Кощея»</h3>
+          <p class="event-card__text">Интерактивное театрализованное приключение по парку с актёрами в образах сказочных персонажей. Маленькие герои спасают царство!</p>
+          <div class="event-card__footer">
+            <div class="event-card__price">900 ₽<small>на ребёнка</small></div>
+            <a href="event.html" class="btn btn--primary btn--sm">Купить билет</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Июль -->
+    <div style="margin:56px 0 32px;">
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--brown-dark);display:flex;align-items:center;gap:16px;">
+        <span>Июль 2026</span>
+        <span style="flex:1;height:1px;background:var(--cream-deeper);"></span>
+        <span style="font-size:0.85rem;font-family:'Lora',serif;font-weight:400;color:var(--text-light);">9 событий</span>
+      </h3>
+    </div>
+
+    <div class="events-grid">
+      <div class="event-card">
+        <div class="event-card__img">
+          <img src="https://loremflickr.com/600/400/folk,market,craft" alt="Ярмарка">
+          <span class="event-card__category cat--festival">Фестиваль</span>
+          <span class="event-card__date-badge">6–7 июля</span>
+        </div>
+        <div class="event-card__body">
+          <div class="event-card__meta">
+            <span>🕐 11:00–21:00</span>
+            <span>👥 Все возрасты</span>
+          </div>
+          <h3 class="event-card__title">Летняя ярмарка народных умельцев</h3>
+          <p class="event-card__text">Двухдневная ярмарка мастеров из всего Поволжья. Более 50 ремесленников, живая музыка, уличная кухня.</p>
+          <div class="event-card__footer">
+            <div class="event-card__price">Вход свободный</div>
+            <a href="event.html" class="btn btn--ochre btn--sm">Подробнее</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-card__img">
+          <img src="https://loremflickr.com/600/400/night,forest,lantern" alt="Ночь в лесу">
+          <span class="event-card__category cat--kids">Дети + взрослые</span>
+          <span class="event-card__date-badge">19 июля</span>
+        </div>
+        <div class="event-card__body">
+          <div class="event-card__meta">
+            <span>🕐 20:00–23:00</span>
+            <span>👥 С 6 лет</span>
+          </div>
+          <h3 class="event-card__title">Ночной квест «Тайны лесного духа»</h3>
+          <p class="event-card__text">Вечерний квест с фонариками по ночному парку. Тайные тропы, загадки и встреча с Лешим. Для смелых!</p>
+          <div class="event-card__footer">
+            <div class="event-card__price">1 100 ₽<small>за человека</small></div>
+            <a href="event.html" class="btn btn--primary btn--sm">Купить билет</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-card__img">
+          <img src="https://loremflickr.com/600/400/children,nature,walk" alt="Школьная экскурсия">
+          <span class="event-card__category cat--kids">Школьникам</span>
+          <span class="event-card__date-badge">Каждую среду</span>
+        </div>
+        <div class="event-card__body">
+          <div class="event-card__meta">
+            <span>🕐 10:00–14:00</span>
+            <span>👥 Классы 1–8</span>
+          </div>
+          <h3 class="event-card__title">Экскурсия-урок «Природа родного края»</h3>
+          <p class="event-card__text">Образовательная прогулка по экотропе с лесником. Гербарий, следы животных, народные растения — живой урок биологии.</p>
+          <div class="event-card__footer">
+            <div class="event-card__price">450 ₽<small>с ученика</small></div>
+            <a href="contacts.html" class="btn btn--green btn--sm">Записать класс</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:48px;">
+      <button class="btn btn--outline" style="color:var(--brown);border-color:var(--cream-deeper);">
+        Показать ещё события →
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ ПОДВАЛ ═══ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="logo" style="margin-bottom:16px;">
+          <div class="logo__icon">🌲</div>
+          <div class="logo__text">
+            <span class="logo__name">Лапкин парк</span>
+            <span class="logo__sub">Кострома</span>
+          </div>
+        </div>
+        <p class="footer__desc">Парк активного отдыха в Костроме. Семейный, тёплый, сказочный.</p>
+      </div>
+      <div>
+        <div class="footer__title">Разделы</div>
+        <div class="footer__links">
+          <a href="index.html">Главная</a>
+          <a href="afisha.html">Афиша событий</a>
+          <a href="#">Мастер-классы</a>
+          <a href="#">Хаски-парк</a>
+          <a href="#">Фестивали</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer__title">Для групп</div>
+        <div class="footer__links">
+          <a href="#">Школьникам</a>
+          <a href="#">Корпоративам</a>
+          <a href="#">Дни рождения</a>
+          <a href="#">Трансфер</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer__title">Контакты</div>
+        <div class="footer__contact">
+          <strong>Адрес:</strong> г. Кострома, [адрес]<br><br>
+          <strong>Телефон:</strong><br>
+          <a href="tel:+74942XXXXXX" style="color:var(--gold)">+7 (4942) XX-XX-XX</a><br><br>
+          <strong>Режим:</strong> Пн–Пт 10:00–20:00, Сб–Вс 09:00–22:00
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Лапкин парк. Все права защищены.</span>
+      <span>Политика конфиденциальности</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
